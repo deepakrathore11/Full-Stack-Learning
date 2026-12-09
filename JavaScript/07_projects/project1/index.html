@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+* {
+  padding: 0;
+  margin: 0;
+}
+body {
+  background-color: #212121;
+  color: white;
+}
+
+.canvas {
+  margin-top: 50px;
+  margin-bottom: 50px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.button {
+  margin-left: 10px;
+  margin-top: 10px;
+  display: inline-block;
+  height: 200px;
+  width: 200px;
+  border: 2px solid black;
+}
+
+#grey {
+  background-color: gray;
+}
+
+#white {
+  background-color: white;
+}
+
+#blue {
+  background-color: blue;
+}
+
+#yellow {
+  background-color: yellow;
+}
+
+#purple{
+    background-color: purple;
+}
+
+h1 {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: black;
+}
+
+h2 {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: black;
+}
+    </style>
+</head>
+
+<body>
+    <h1>Color Scheme Switcher</h1>
+    <div class="canvas">
+        <div class="button" id="grey"></div>
+        <div class="button" id="white"></div>
+        <div class="button" id="blue"></div>
+        <div class="button" id="yellow"></div>
+        <div class="button" id="purple"></div>
+    </div>
+    <h2>Try Clicking on one of the Colors above
+        <span>to Change the Background Color of this Page..!</span>
+    </h2>
+     <script src="script.js"></script>
+</body>
+
+</html>
